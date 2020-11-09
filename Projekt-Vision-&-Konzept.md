@@ -1,1 +1,0 @@
-# Projekt Vision & Konzept
