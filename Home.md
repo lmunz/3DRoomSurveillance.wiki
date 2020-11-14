@@ -1,0 +1,1 @@
+# Wiki für das semsterübergreifende Projekt des Medieninformatik Masters an der Technischen Hochschule Köln
