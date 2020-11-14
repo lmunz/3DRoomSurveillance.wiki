@@ -1,5 +1,3 @@
-# Menu
-
 * [Home][home]
 * [Projekt: Vision & Konzept][p_vk]
 
