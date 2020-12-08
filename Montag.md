@@ -16,6 +16,9 @@
 * _Die Teams präsentieren gegenseitig ihre Vorbereitung_
 
 ### Ergebnis der Session
+Zunächst wurden aus den Studenten des Schwerpunktes Visual Computing zwei dreier Teams gebildet. In der dreier Gruppe wurden dann die einzelnen Rollen verteilt. Alexander Kring wurde als Entscheider, Lukas Munz als Projektleiter und Merle Struckmann als Protokollantin festgelegt. 
+Zudem wurde die Aufgabenstellung besprochen und das Ziel gesetzt eine genauere Zielsetzung zu konkretisieren. 
+Als Tools wurden Miro für die Bearbeitung von den Aufgaben sowie Agantty für das Zeitmanagment festgelegt. 
 
 ### Bis zur nächsten Session
 
@@ -23,7 +26,7 @@
 
 ### Vorbereitung
 * _Besteht das Team?_
-* _Ist das GIthub-Projektrepo angeleg?_
+* _Ist das Github-Projektrepo angeleg?_
 * _Gibt es einen ersten Eintrag in der Prozessdokumentation im Github Wiki?_
 * _Experteninterviews und HMW Fragen_
 
@@ -34,5 +37,15 @@
 * _Vorbereitung Expertnerinterviews_
 
 ### Ergebnis der Session
+Während der Session wurde die Frage gestellt "Was ein Wunder ein Tag vor der Projektpräsentation für uns wäre?".
+Hierbei kamen folgenden Ergebnissen: 
+- Das Projekt wurde fertig
+- Jedes Teammitglied ist 100% zufrieden mit dem Projekt
+- Übersehene Fehler wurden korrigiert
+- Alles funktioniert so wie es soll
+- Präsentation wird 2 Monate nach hinten verschoben
+- Das Projekt wird automatisch mit einer 1.0 bewertet
+- Angebote für kommerzielle Variante/Implementierung unseres Projekts
 
 ### Bis zur nächsten Session
+Sollte die Zielsetzung sowie das Thema genauer konkretisiert werden, sodass wir Experten für das Interview finden können. Zudem sollen Fragen für das Experteninterview formuliert werden. 
