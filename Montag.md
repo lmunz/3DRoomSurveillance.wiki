@@ -19,8 +19,10 @@
 Zunächst wurden aus den Studenten des Schwerpunktes Visual Computing zwei dreier Teams gebildet. In der dreier Gruppe wurden dann die einzelnen Rollen verteilt. Alexander Kring wurde als Entscheider, Lukas Munz als Projektleiter und Merle Struckmann als Protokollantin festgelegt. 
 Zudem wurde die Aufgabenstellung besprochen und das Ziel gesetzt eine genauere Zielsetzung zu konkretisieren. 
 Als Tools wurden Miro für die Bearbeitung von den Aufgaben sowie Agantty für das Zeitmanagment festgelegt. 
+Zusätzlich wurde das Github Repo angelegt und alle Teammitglieder eingeladen. 
 
 ### Bis zur nächsten Session
+Sollte jedes Teammitlgied sich genauer in das Thema eingearbeitet haben um hierbei erste Ergebnisse bezüglich der Hardware vorweisen zu können
 
 ## Mittwoch, 25. November 2020
 
