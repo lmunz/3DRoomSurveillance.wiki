@@ -1,1 +1,1 @@
-.
+_**Diese Seite wurde bisher nur angelegt, um die Struktur des Wikis zu verdeutlichen.**<br/>Hier werden die erarbeiteten Artefakte aus dem zweiten Teil des semesterübergreifenden Projektes dargelegt und dokumentiert. Eine genauere Beschreibung des kommenden Inhalts ist [hier](https://www.medieninformatik.th-koeln.de/study/master/moduls/ma_modul_projekt_verwertung/) nachzulesen._
