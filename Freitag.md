@@ -5,8 +5,8 @@ Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierb
 
 ## Ergebnisse
 
-# Proband 1
+### Proband 1
 
-# Proband 2
+### Proband 2
 
-# Proband 3
+### Proband 3
