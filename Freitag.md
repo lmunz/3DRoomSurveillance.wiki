@@ -3,10 +3,10 @@ An diesen Tag des Design Sprints wird der Prototyp an realen Benutzern getestet.
 Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierbei sollte der Benutzer beschreiben wie gut die Gestaltungslösung darstellt, wenn ein Produkt im Regal fehlt bzw. wenn ein neues Produkt im Regal hinzu gekommen ist.
 
 
-### Ergebnisse
+## Ergebnisse
 
-## Proband 1
+# Proband 1
 
-## Proband 2
+# Proband 2
 
-## Proband 3
+# Proband 3
