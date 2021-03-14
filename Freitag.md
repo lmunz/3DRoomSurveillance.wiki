@@ -8,5 +8,24 @@ Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierb
 ### Proband 1
 
 ### Proband 2
+#### Verbesserungen
+* Muss man wissen wieviel fps (etc) die Kamera braucht?
+* Der Name „Heatmap“ ist nicht eindeutig
+* Trackinganzeige wenn nichts erkannt wird
+* Was für Objekte? (besonders für Log)
+* Aufzeichnungen herunteladen?
+* Harken bei Aufzeichnugen „länger speichern“
+* Historie → Tagesaufteilung
+
+#### Eintellungen erwartungen:
+* Wann die Kamera an sein soll
+* Welche Produkte sollen getrackt werden?
+* Aufzeichnungen? Speicherplatz, Aufzeichnungen überschreiben, Auflösung?
+
+#### Positives Feedback
+* Aufteilung ist „standardansicht“
+* Signalleuchte über Video ist gut
+* Aufzeichnungen an die stelle springen
+* Nichts schwierig zu verstehen außer Heatmap
 
 ### Proband 3
