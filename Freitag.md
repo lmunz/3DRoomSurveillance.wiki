@@ -16,7 +16,7 @@ Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierb
 * Markierungen auf der Zeitachse wo etwas im Regal passiert
 * Historie sollte Filtermöglichkeiten bieten (z.B. nach allen Objektentnahmen oder bestimmten Tagen)
 
-#### Eintellungen erwartungen:
+#### Eintellungen Erwartungen:
 * Einstellungen bezüglich der Kamera (z.B. festlegung des Zooms)
 * Zeitfenster für die Aufzeichnungen
 
@@ -34,7 +34,7 @@ Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierb
 * Harken bei Aufzeichnugen „länger speichern“
 * Historie → Tagesaufteilung
 
-#### Eintellungen erwartungen:
+#### Eintellungen Erwartungen:
 * Wann die Kamera an sein soll
 * Welche Produkte sollen getrackt werden?
 * Aufzeichnungen? Speicherplatz, Aufzeichnungen überschreiben, Auflösung?
