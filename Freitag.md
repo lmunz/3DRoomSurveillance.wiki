@@ -46,3 +46,16 @@ Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierb
 * Nichts schwierig zu verstehen außer Heatmap
 
 ### Proband 3
+#### Verbesserungen
+* Verständnis des Begriffs "Heatmap" verdeutlichen
+* Anzeige bzw. Visualisierung von "Kein Ereignis" / "Ereignis" verdeutlichen (ggf. mit Hinweisen)
+* Funktionsweise des "Trackings" genauer definieren
+*Ereignisse im Zeitstrahl des gespeicherten Videos markieren
+
+#### Einstellungen Erwartungen
+* Konfiguration der Kamera (Aktivzeit, Anzahl der Kameras verwalten)
+* Zugriffsrechte der Nutzer verwalten
+
+#### Positives Feedback
+* Übersichtliche Darstellung
+* Keine Ergänzungen zu notwendigen Funktionen des Prototyps
