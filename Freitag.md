@@ -6,6 +6,23 @@ Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierb
 ## Ergebnisse
 
 ### Proband 1
+#### Verbesserungen
+* Signalleuchte über dem Video, die Bedeutung nicht eindeutig
+* Signalleuchte ist zu unaufdringlich 
+* Sinn der Heatmap ist unklar
+* Tracking ist schwer zu erkennen wenn die Heatmap eingeschalten ist
+* Sortierung der Aufzeichnungen sollte bei dem aktuellsten Video anfangen
+* Zeitachse bei dem Video der Aufzeichnungen
+* Markierungen auf der Zeitachse wo etwas im Regal passiert
+* Historie sollte Filtermöglichkeiten bieten (z.B. nach allen Objektentnahmen oder bestimmten Tagen)
+
+#### Eintellungen erwartungen:
+* Einstellungen bezüglich der Kamera (z.B. festlegung des Zooms)
+* Zeitfenster für die Aufzeichnungen
+
+#### Positives Feedback
+* Aufbau ist übersichtlich
+* Tracking von Objekten + die Anzeige im Video
 
 ### Proband 2
 #### Verbesserungen
@@ -25,7 +42,7 @@ Das Nutzerinterview war hauptsächlich auf die Problemerkennung ausgelegt. Hierb
 #### Positives Feedback
 * Aufteilung ist „standardansicht“
 * Signalleuchte über Video ist gut
-* Aufzeichnungen an die stelle springen
+* Aufzeichnungen an die Stelle springen
 * Nichts schwierig zu verstehen außer Heatmap
 
 ### Proband 3
