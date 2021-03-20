@@ -4,7 +4,7 @@ _Beschreibung folgt_
 * [Dienstag][di]
 * [Mittwoch][mi]
 * [Donnerstag][do]
-* [Freitag][fr]
+
 * [Reflexion][re]
 
 [mo]:   https://github.com/lmunz/3DRoomSurveillance/wiki/Montag
