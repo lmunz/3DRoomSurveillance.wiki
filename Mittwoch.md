@@ -8,7 +8,7 @@ Der Fokus des Prototypen liegt auf der Visualisierung von der Problemdarstellung
 
 Zusätzlich zu der aktuell laufenden Kamera sollen auch gespeicherte Aufnahme einsehbar sein. Hierfür wurde der Screen Aufzeichnungen erstellt, der eine Liste mit allen gespeicherten Aufnahmen enthält und zusätzlich die Möglichkeit bietet diese Aufnahmen anzusehen. Hierbei sollen geschehene Ereignisse wie zum Beispiel ein entnommenes Produkt in Form einer Textbox mit Zeitstempel angezeigt werden. Als eine rein textuelle Ereignisliste dient zusätzlich der Historie-Screen, wo aktuell alle Ereignisse des Tages inklusive Systemereignisse, die nicht im Regal statt finden, angezeigt werden. Der Einstellungen-Screen wurde zunächst offen gehalten. Hierbei wird erhofft das entsprechende Erwartungen von den Probanden abgeleitet werden können, um eine vollständige Liste aller benötigten Einstellungen zu erhalten. Der reife Grad des Prototypen soll sich entsprechend aus den Nutzerinterviews am Freitag ermittelt werden. Anschließend sollen die Vor- bzw. Nachteile analysiert und der Prototyp dementsprechend angepasst werden.
 
-Link zum Prototyp: https://www.figma.com/proto/S5hcI9E5z40Ak1s5nUvEZS/Erste-Entwurfe?node-id=8%3A3&viewport=-21%2C5236%2C0.31097960472106934&scaling=min-zoom
+Link zum Prototyp: [Prototyp](https://www.figma.com/proto/S5hcI9E5z40Ak1s5nUvEZS/Erste-Entwurfe?node-id=8%3A3&viewport=-21%2C5236%2C0.31097960472106934&scaling=min-zoom)
 
 ## Screen Benennung 
 1. Login-Screen 
