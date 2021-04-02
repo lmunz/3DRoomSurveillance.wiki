@@ -2,7 +2,7 @@ Der Dienstag im Design Sprint 2.0 soll dabei helfen sich für eine der erarbeite
 Am Anfang des Sprinttages hat hierzu jedes der drei Teammitglieder einen der Entwürfe eines anderen Teammitglieds vorgestellt. In der anschließenden Stillarbeitsphase hat daraufhin jeder die Möglichkeit bekommen Feedback und Fragen zu den verschiedenen Entwürfen zu stellen und positive Aspekte hervorzuheben. Mit diesen Ergebnissen wurden dann in einer Gruppendiskussion die favorisierten Komponenten zusammengefügt und zu einem finalen Lösungsansatz ausgearbeitet. 
 
 Storyboard:
-1. Sicherheitsdienst am Pc
+1. Sicherheitsdienst am PC
 1. Kunde nimmt Produkt aus dem Regal
 1. Meldung vom System
 1. Kamerabild mit Fehlermeldung
