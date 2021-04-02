@@ -11,4 +11,4 @@ Storyboard:
 1. Sicherheitsdienst bestätigt neue Produkte
 1. Alles wieder gut im Regal
 
-[[/images/storyboard/storyboard_final.png\]]
+![Storyboard](https://github.com/lmunz/3DRoomSurveillance/wiki/images/storyboard/storyboard_final.png)
