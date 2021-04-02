@@ -1,3 +1,3 @@
-|[[/images/p1/menu/emoji_designSprint.png]]|[[/images/p1/menu/emoji_konzeption.png]]|[[/images/p1/menu/emoji_prototyp.png]]|[[/images/p1/menu/emoji_backlog.png]]|[[/images/p1/menu/emoji_praesentation.png]]
+|[[/images/p1/menu/emoji_designSprint.png\|width=500px]]|[[/images/p1/menu/emoji_konzeption.png\|width=500px]]|[[/images/p1/menu/emoji_prototyp.png\|width=500px]]|[[/images/p1/menu/emoji_backlog.png\|width=500px]]|[[/images/p1/menu/emoji_praesentation.png\|width=300px]]
 |:--:|:--:|:--:|:--:|:--:|
 |**[Design Sprint](https://github.com/lmunz/3DRoomSurveillance/wiki/Design-Sprint)**|**[Konzept](https://github.com/lmunz/3DRoomSurveillance/wiki)**|**[Prototyp](https://github.com/lmunz/3DRoomSurveillance/wiki)**|**[Backlog](https://github.com/lmunz/3DRoomSurveillance/wiki)**|**[Abschlusspräsentation](https://github.com/lmunz/3DRoomSurveillance/wiki)**
