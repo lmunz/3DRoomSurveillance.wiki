@@ -1,4 +1,4 @@
-Der erste Tag des Sprints ist der Sprintmontag. An diesem Tag sind nach _Knapp_ folgende Aufgaben zu erledigen:
+Der erste Tag des Sprints ist der Sprintmontag. An diesem Tag sind nach [_Knapp_](https://www.thesprintbook.com/) folgende Aufgaben zu erledigen:
 
 _"Die strukturierten Diskussionen, die am Montag geführt werden, ebnen den Weg für die Sprint-Woche. Am Morgen **beginnen Sie mit dem Ende** und einigen sich auf ein langfristiges Ziel. Als Nächstes erstellen Sie einen Routenplan, eine Landkarte, die Sie zum Ziel führt. Am Nachmittag bitten Sie die **Experten** Ihres Unternehmens, der Gruppe ihr Wissen zu vermitteln. Und schließlich wählen Sie ein **Ziel** aus: ein ehrgeiziges, aber machbares Teilstück des Problems, das Sie in einer Woche lösen können."_
 
