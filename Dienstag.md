@@ -10,3 +10,5 @@ Storyboard:
 1. Angestellter fügt neues Produkt in das Regal
 1. Sicherheitsdienst bestätigt neue Produkte
 1. Alles wieder gut im Regal
+
+[[/images/storyboard/storyboard_final.png\]]
