@@ -6,10 +6,19 @@ _"Die strukturierten Diskussionen, die am Montag geführt werden, ebnen den Weg 
 ## Artefakte
 
 ### Sprintziel (Long Term Goal)
+|[[/images/p1/montag/longterm.png]]|
+|:--:|
+|Auswahl des Sprintziels|
 
 ### Sprintfragen
+|[[/images/p1/montag/sprintquestions.png]]|
+|:--:|
+|Aufstellen der Sprintfragen|
 
 ### Routenplan (User Journey Map)
+|[[/images/p1/montag/routemap.png]]|
+|:--:|
+|Entwickelter Routenplan|
 
 ### Experteninterview
 Für das Experteninterview wurde der Geschäftsführer der **IDS Imaging Development Systems GmbH**, Jan Hartmann, befragt. Dabei wurden folgende Fragen aus dem zuvor erarbeiteten Leitfaden gestellt:
