@@ -26,4 +26,8 @@ Für das Experteninterview wurde der Geschäftsführer der **IDS Imaging Develop
   * Gibt es Daten zu der Ganauigkeit?
   * Was sind dabei die tragenden Faktoren?
 * Was ist das durchschnittliche Preissegment pro Kamera?
-* Haben Sie noch Anmerkungen zu unserem Projekt? 
+* Haben Sie noch Anmerkungen zu unserem Projekt?
+
+Zusammenfassend lässt sich sagen, dass wir zwei wichtige Kernaussagen aus dem Interview entnehmen konnten:
+  * Beleuchtung ist ein wichtiges Thema. Auch wenn die Time-of-Flight-Kamerasin Dunkelheit funktionieren braucht die RGB-Kamera dennoch Licht. Dies ist einerseits für die Nachvollziehbarkeit durch einen Menschen hilfreich, wenn er das System ̈uberwacht, aber andererseits auch eine Notwendigkeit für die Objektrekonstruktion, da ohne RGB-Bild keine Textur erschaffen werden kann.
+  * Time-of-Flight-Kameras sind sehr gut geeignet für Prototyping und bieten ausreichende Genauigkeit für die meisten Zwecke. Sofern keine  millimetergenaue Präzision gefordert ist, reichen die meisten Handelsüblichen Time-of-Flight-Kameras aus. Das Preis-/Leistungsverhältnis ist deutlich besser als bei Konkurrenztechnologien. Dennoch sind umfangreiche Nachforschungen anzustellen, da die verschiedenen Time-of-Flight-Kameras natürlich dennoch Unterschiede aufweisen.
