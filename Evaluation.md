@@ -1,0 +1,1 @@
+Im Rahmen des Projektes 3 wurden die Ergebnisse der Vorangegangenen Semester Evaluiert. 
