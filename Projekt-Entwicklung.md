@@ -1,1 +1,3 @@
-_**Diese Seite wurde bisher nur angelegt, um die Struktur des Wikis zu verdeutlichen.**<br/>Hier werden die erarbeiteten Artefakte aus dem zweiten Teil des semesterübergreifenden Projektes dargelegt und dokumentiert. Eine genauere Beschreibung des kommenden Inhalts ist [hier](https://www.medieninformatik.th-koeln.de/study/master/moduls/ma_modul_projekt_entwicklung/) nachzulesen._
+In der zweiten Phase des Projektes wurde das im vorherigen Semester geplante System entwickelt. Es konnten nicht alle Anforderungen umgesetzt werden, genauere Infos dazu können in der [Dokumentation](https://github.com/lmunz/3DRoomSurveillance/files/8309090/Entwicklung_3DRaum_berwachung.pdf)oder in der [Projektevaluation](https://github.com/lmunz/3DRoomSurveillance/wiki/Evaluation) gefunden werden. 
+
+Der [Programmcode](https://github.com/lmunz/3DRoomSurveillance) für das umgesetzte Projekt ist hier aufzufinden.
