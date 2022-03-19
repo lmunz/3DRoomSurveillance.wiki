@@ -1,1 +1,4 @@
-_**Diese Seite wurde bisher nur angelegt, um die Struktur des Wikis zu verdeutlichen.**<br/>Hier werden die erarbeiteten Artefakte aus dem dritten Teil des semesterübergreifenden Projektes dargelegt und dokumentiert. Eine genauere Beschreibung des kommenden Inhalts ist [hier](https://www.medieninformatik.th-koeln.de/study/master/moduls/ma_modul_projekt_verwertung/) nachzulesen._
+
+|[[/images/home/emoji_evaluation.png\|width=300px]]|[[/images/home/emoji_entwicklung.png\|width=300px]]|[[/images/home/emoji_konzeption.png\|width=300px]]|
+|:--:|:--:|:--:|
+|**[Evaluation](https://github.com/lmunz/3DRoomSurveillance/wiki/Projekt-Vision-&-Konzept)**|**[Redesign](https://github.com/lmunz/3DRoomSurveillance/wiki/Projekt-Entwicklung)**|**[Dokumentation](https://github.com/lmunz/3DRoomSurveillance/wiki/Projekt-Forschung,-Evaluation-Assessment,-Verwertung)**
